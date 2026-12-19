@@ -63,7 +63,7 @@ body {
 .hero {
   position: relative;
   height: 520px;
-  background: url("house8.jpg") center/cover no-repeat fixed;
+  background: url("images/house8.jpg") center/cover no-repeat fixed;
   display: flex;
   justify-content: center;
   align-items: center;
