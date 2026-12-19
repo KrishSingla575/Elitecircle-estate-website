@@ -3,101 +3,77 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Us - Real Estate</title>
+  <meta name="description" content="Meet Elite Circle Estate and discover our thoughtful approach to finding exceptional homes.">
+  <title>About Us | Elite Circle Estate</title>
+  <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="About.css">
 </head>
 <body>
   <header>
-    <nav class="navbar">
-        <div>
-            <h1>About Us</h1>
-            <p>Delivering Luxury, Trust, and Excellence Since 1990</p>
-        </div>
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="About.html" class="active">About</a>
-            <a href="Contact.html">Contact</a>
-            <a href="Services.html">Services</a>
-            <button id="theme-toggle">Dark Mode 🌙</button>
-        </div>
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="index.html" aria-label="Elite Circle Estate home">
+        <img src="images/logo.jpeg" alt="Elite Circle Estate">
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="About.html" class="active">About</a>
+        <a href="Services.html">Services</a>
+        <a href="Contact.html">Contact</a>
+        <button id="theme-toggle" type="button" aria-label="Toggle dark mode">Dark mode</button>
+      </div>
     </nav>
   </header>
 
-  <section class="vision">
-    <h2>Our Vision</h2>
-    <p>We aim to redefine real estate experiences by combining innovation, customer excellence, and unmatched service standards. Our vision is to be the go-to solution for luxury homes and investments across India.</p>
+  <section class="page-hero">
+    <span class="eyebrow">A little about us</span>
+    <h1>Property is personal.<br>So are we.</h1>
+    <p>Local knowledge, considered advice and a genuine commitment to helping people feel at home.</p>
   </section>
 
-  <section>
-    <h2>Featured Homes</h2>
-    <div class="homes">
-      <div class="home-card">
-        <img src="images/house1.jpg" alt="Luxury Villa">
-        <h3>Modern Luxury Villa – Tamil Nadu</h3>
-        <p>A contemporary masterpiece blending sleek architecture with lush green surroundings. Spacious interiors, floor-to-ceiling windows, and a private pool make this villa a dream home.</p>
+  <main class="container">
+    <section class="vision">
+      <span class="eyebrow">Our vision</span>
+      <h2>Make every move feel like the right one.</h2>
+      <p>We bring innovation, personal attention and high standards together to make finding a home or making a property investment a more thoughtful experience. Our team knows the South Delhi market and takes the time to understand what matters to you.</p>
+    </section>
+
+    <section class="homes-section">
+      <div class="section-heading">
+        <span class="eyebrow">Homes with character</span>
+        <h2>A glimpse of what’s possible</h2>
+        <p>From calm, contemporary spaces to homes made for gathering, every property has a story.</p>
       </div>
-
-      <div class="home-card">
-        <img src="images/house2.jpg" alt="South Indian Villa">
-        <h3>Elegant South Indian Villa – Kerala</h3>
-        <p>Traditional charm meets modern design. This villa features intricate woodwork, open courtyards, and a serene garden space perfect for family living.</p>
+      <div class="homes-grid">
+        <article class="home-card">
+          <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=85" alt="Modern villa framed by greenery">
+          <h3>Modern Garden Villa</h3>
+          <p>Open, light-filled living with considered details and room to unwind.</p>
+        </article>
+        <article class="home-card">
+          <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=1200&q=85" alt="Elegant home interior with warm natural light">
+          <h3>Warm, Contemporary Living</h3>
+          <p>Natural textures, generous spaces and a calm, welcoming feel.</p>
+        </article>
+        <article class="home-card">
+          <img src="https://images.unsplash.com/photo-1600047509358-9dc75507daeb?auto=format&fit=crop&w=1200&q=85" alt="Contemporary family home with landscaped grounds">
+          <h3>Private Family Retreat</h3>
+          <p>A private setting designed for slow mornings and memorable evenings.</p>
+        </article>
       </div>
+    </section>
 
-      <div class="home-card">
-        <img src="images/house3.jpg" alt="Bangalore Penthouse">
-        <h3>Luxury Penthouse – Bangalore</h3>
-        <p>A sky-high residence with panoramic city views, rooftop lounge, and smart home automation for modern living.</p>
-      </div>
-
-      <div class="home-card">
-        <img src="images/house4.jpg" alt="Mumbai Apartment">
-        <h3>Stylish Mumbai Apartment</h3>
-        <p>A chic urban residence with minimalist interiors, smart storage solutions, and panoramic city views. Ideal for professionals seeking comfort and convenience.</p>
-      </div>
-
-      <div class="home-card">
-        <img src="images/house5.jpg" alt="Delhi Home">
-        <h3>Contemporary Delhi Home</h3>
-        <p>A bold design with geometric lines, vertical glazing, and warm textures. This home is a statement of style and functionality.</p>
-      </div>
-
-      <div class="home-card">
-        <img src="images/house6.jpg" alt="Chennai Smart Home">
-        <h3>Smart Family Home – Chennai</h3>
-        <p>A modern family home equipped with smart technology, spacious living areas, and eco-friendly design features.</p>
-      </div>
-
-      <div class="home-card">
-        <img src="images/house7.jpg" alt="Goa Beach Villa">
-        <h3>Beachfront Villa – Goa</h3>
-        <p>Wake up to ocean views in this stunning villa. Featuring open terraces, modern interiors, and direct beach access.</p>
-      </div>
-
-      <div class="home-card">
-        <img src="images/house8.jpg" alt="Jaipur Heritage Home">
-        <h3>Heritage Mansion – Jaipur</h3>
-        <p>Experience royal living in this heritage-style mansion with ornate arches, courtyards, and traditional Rajasthani design.</p>
-      </div>
-
-      <div class="home-card">
-      <img src="images/house9.jpg" alt="Noida Smart Apartment">
-      <h3>Smart Apartment – Noida</h3>
-      <p>Equipped with smart technology, this apartment offers convenience, security, and modern urban living.</p>
-    </div>
-    </div>
-  </section>
-
-  <section class="founder">
-    <h2>Founder’s Message</h2>
-    <p><em>"Passion for property… we were born with it! Our clients’ satisfaction is our success. We continue to innovate, expand, and deliver homes that reflect beauty, trust, and value."</em></p>
-  </section>
+    <section class="founder">
+      <span class="eyebrow">A note from our founder</span>
+      <h2>Homes are about people, first.</h2>
+      <p>“Passion for property… we were born with it! Our clients’ satisfaction is our success. We continue to innovate, expand and deliver homes that reflect beauty, trust and value.”</p>
+    </section>
+  </main>
 
   <footer>
-    <p>&copy; 2025 Elite Circle Estate Company. All Rights Reserved.<br>
-    Feel free to contact us in case of any queries:- <br>
-    +91 98765 43210 , +91 91234 56789</p>
+    <p>&copy; 2026 Elite Circle Estate. All rights reserved.</p>
+    <p>Contact: +91 98765 43210 · +91 91234 56789</p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
-<script src="script.js"></script>
 </html>
- 
