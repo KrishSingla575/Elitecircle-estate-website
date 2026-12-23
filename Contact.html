@@ -3,57 +3,101 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Contact Us - Real Estate</title>
+  <meta name="description" content="Contact Elite Circle Estate for help finding or selling your next property.">
+  <title>Contact Us | Elite Circle Estate</title>
+  <link rel="stylesheet" href="style.css">
   <link rel="stylesheet" href="contact.css">
 </head>
 <body>
   <header>
-     <nav class="navbar">
-        <div>
-            <h1>☎️ Contact Us</h1>
-        </div>
-        <div class="nav-links">
-            <a href="index.html">Home</a>
-            <a href="About.html">About</a>
-            <a href="Contact.html" class="active">Contact</a>
-            <a href="Services.html">Services</a>
-            <button id="theme-toggle">Dark Mode 🌙</button>
-        </div>
+    <nav class="navbar" aria-label="Main navigation">
+      <a class="logo" href="index.html" aria-label="Elite Circle Estate home">
+        <img src="images/logo.jpeg" alt="Elite Circle Estate">
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Services.html">Services</a>
+        <a href="Contact.html" class="active">Contact</a>
+        <button id="theme-toggle" type="button" aria-label="Toggle dark mode">Dark mode</button>
+      </div>
     </nav>
   </header>
 
-  <div class="container">
-    <div class="contact-info">
-      <h2>Get in Touch</h2>
-      <p><strong>Phone:</strong> +91 98765 43210</p>
-      <p><strong>Email:</strong> info@elitecircleestate.com</p>
-      <p><strong>Address:</strong> EliteCircle Estate Pvt. Ltd., Sonipat, Haryana</p>
+  <section class="page-hero">
+    <span class="eyebrow">Let’s talk property</span>
+    <h1>Tell us what you’re looking for.</h1>
+    <p>Share a little about your plans. Our team will be in touch to help you take the next step.</p>
+  </section>
+
+  <main class="container">
+    <div class="contact-grid">
+      <section class="contact-info">
+        <span class="eyebrow">We’re easy to reach</span>
+        <h2>Start a conversation</h2>
+        <p class="intro">Whether you’re buying, selling, renting or simply exploring, we’re happy to help.</p>
+        <div class="contact-detail">
+          <strong>Call us</strong>
+          <a href="tel:+919876543210">+91 98765 43210</a>
+        </div>
+        <div class="contact-detail">
+          <strong>Email us</strong>
+          <a href="mailto:info@elitecircleestate.com">info@elitecircleestate.com</a>
+        </div>
+        <div class="contact-detail">
+          <strong>Visit us</strong>
+          <p>Elite Circle Estate, Sonipat, Haryana</p>
+        </div>
+        <p class="contact-hours">Monday to Saturday<br>9:00 AM – 7:00 PM</p>
+      </section>
+
+      <form class="contact-form" id="contact-form">
+        <span class="eyebrow">Send us a note</span>
+        <h2>How can we help?</h2>
+        <p>Complete the form and we’ll get back to you soon.</p>
+        <div class="form-group">
+          <label for="name">Your name</label>
+          <input type="text" id="name" name="name" class="name" autocomplete="name" placeholder="e.g. Ananya Sharma" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email address</label>
+          <input type="email" id="email" name="email" class="email" autocomplete="email" placeholder="you@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="phone">Phone number <span>(optional)</span></label>
+          <input type="tel" id="phone" name="phone" class="phone" autocomplete="tel" placeholder="+91">
+        </div>
+        <div class="form-group">
+          <label for="interested_in">What are you interested in?</label>
+          <input type="text" id="interested_in" name="interested_in" class="interested_in" placeholder="Buying, selling, renting…" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Your message</label>
+          <textarea id="message" name="message" class="message" placeholder="Tell us a little about what you need…" required></textarea>
+        </div>
+        <button type="submit" class="btn primary-btn">Send enquiry</button>
+      </form>
     </div>
 
-    <form action="send_form.php" method="POST" id="contact-form">
-      <input type="text" name="name" placeholder="Your Name" class="name" required>
-      <input type="email" name="email" placeholder="Your Email" class="email" required>
-      <input type="text" name="phone" placeholder="Your Phone" class="phone">
-      <input type="text" name="interested_in" placeholder="Interested In" class="interested_in" required>
-      <textarea name="message" placeholder="Your Message" class="message" required></textarea>
-      <button type="submit">Send Message</button>
-    </form>
+    <section class="map-section">
+      <h2>Find us in Sonipat</h2>
+      <div class="map-container">
+        <iframe
+          src="https://www.google.com/maps?q=Sonipat%2C%20Haryana%2C%20India&output=embed"
+          title="Map showing Sonipat, Haryana"
+          allowfullscreen
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </section>
+  </main>
 
-    <div class="map">
-      <h2>Find Us Here</h2>
-      <iframe 
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.123456789!2d77.012345!3d28.987654!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d123456789abc%3A0xabcdef123456789!2sSonipat%2C%20Haryana!5e0!3m2!1sen!2sin!4v1700000000000"
-        allowfullscreen=""
-        loading="lazy">
-      </iframe>
-    </div>
-  </div>
+  <footer>
+    <p>&copy; 2026 Elite Circle Estate. All rights reserved.</p>
+    <p>Contact: +91 98765 43210 · +91 91234 56789</p>
+  </footer>
 
-<footer>
-    <p>&copy; 2025 Elite Circle Estate Company. All Rights Reserved.<br>
-    Feel free to contact us in case of any queries:- <br>
-    +91 98765 43210 , +91 91234 56789</p>
-</footer>
+  <script src="script.js"></script>
 </body>
-<script src="script.js"></script>
 </html>
